@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Vegetable Shop</string>
+
+    <string-array name="price_filter_options">
+        <item>-- Khoảng giá --</item>
+        <item>Dưới 20,000đ</item>
+        <item>20,000đ - 50,000đ</item>
+        <item>Trên 50,000đ</item>
+    </string-array>
+</resources>

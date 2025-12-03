@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Menu chung -->
+    <include layout="@layout/menu_header" />
+        <!-- Tiêu đề -->
+    <TextView
+        android:text="Thông tin cá nhân"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#4A403A"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"/>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"
+        android:padding="20dp">
+        <!-- Thẻ thông tin -->
+        <TextView
+            android:text="Họ tên:"
+            android:textColor="#4A403A"
+            android:layout_marginTop="4dp"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"/>
+        <EditText
+            android:id="@+id/edtName"
+            android:hint="Nhập họ tên"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:padding="12dp"
+            android:textColor="#000"/>
+
+        <TextView
+            android:text="Email:"
+            android:textColor="#4A403A"
+            android:layout_marginTop="12dp"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"/>
+        <EditText
+            android:id="@+id/edtEmail"
+            android:hint="Email"
+            android:enabled="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:padding="12dp"
+            android:textColorHint="#888"/>
+
+        <TextView
+            android:text="Địa chỉ:"
+            android:textColor="#4A403A"
+            android:layout_marginTop="12dp"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"/>
+        <EditText
+            android:id="@+id/edtAddress"
+            android:hint="Nhập địa chỉ"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:padding="12dp"
+            android:textColor="#000"/>
+
+        <TextView
+            android:text="Mật khẩu mới (tùy chọn):"
+            android:textColor="#4A403A"
+            android:layout_marginTop="12dp"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"/>
+        <EditText
+            android:id="@+id/edtPassword"
+            android:hint="Nhập mật khẩu mới"
+            android:inputType="textPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:padding="12dp"/>
+
+        <!-- Nút cập nhật -->
+        <Button
+            android:id="@+id/btnUpdate"
+            android:text="Cập nhật thông tin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#3B7A57"
+            android:textColor="#FFF"
+            android:textAllCaps="false"
+            android:layout_marginTop="20dp"
+            android:padding="12dp"/>
+    </LinearLayout>
+
+</LinearLayout>
